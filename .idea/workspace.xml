@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3e5e96f3-c6c8-4e8c-9146-4c328a252530" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ejercicios/Ejercicio1.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/ejercicios/Ejercicio2.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/enumeradores/Main.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/herencia/Main.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/interfaces/CD.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/interfaces/comunicacion_entre_clases/EjemploInterfaceCapas.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/interfaces/comunicacion_entre_clases/Main.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/kotlin/kotlin_initial/Variables.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/clasesyobjetos/Clase.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/clasesyobjetos/Clase.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/clasesyobjetos/Main.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/clasesyobjetos/Main.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/clasesyobjetos/Song.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/clasesyobjetos/Song.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/interfaces/Cassette.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/interfaces/Cassette.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/interfaces/Main.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/interfaces/Main.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/polimorfismo/Animal.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/polimorfismo/Animal.kt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin Interface" />
+        <option value="Kotlin File" />
+        <option value="Kotlin Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/src/main/kotlin" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2OQej2GOPrm8knkY42KZRTR10iF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Kotlin.EjemploInterfaceCapasKt.executor": "Run",
+    "Kotlin.Ejercicio2Kt.executor": "Run",
+    "Kotlin.ExampleHerenciaKt.executor": "Run",
+    "Kotlin.MainKt (3).executor": "Run",
+    "Kotlin.MainKt.executor": "Run",
+    "Kotlin.VariablesKt.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/agustin/Desktop/lapicito/lapicito.backend",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\agustin\IdeaProjects\KotlinExamples\src\main\kotlin\clasesyobjetos" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Kotlin.ExampleHerenciaKt">
+    <configuration name="EjemploInterfaceCapasKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="interfaces.comunicacion_entre_clases.EjemploInterfaceCapasKt" />
+      <module name="KotlinExamples" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ExampleHerenciaKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="herencia.ExampleHerenciaKt" />
+      <module name="KotlinExamples" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainKt (3)" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="interfaces.comunicacion_entre_clases.MainKt" />
+      <module name="KotlinExamples" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="clasesyobjetos.MainKt" />
+      <module name="KotlinExamples" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VariablesKt" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="kotlin_initial.VariablesKt" />
+      <module name="KotlinExamples" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Kotlin.ExampleHerenciaKt" />
+        <item itemvalue="Kotlin.MainKt" />
+        <item itemvalue="Kotlin.VariablesKt" />
+        <item itemvalue="Kotlin.EjemploInterfaceCapasKt" />
+        <item itemvalue="Kotlin.MainKt (3)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="jdk-11.0.22-corretto-11.0.22-4caba194b151-868cef46" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3e5e96f3-c6c8-4e8c-9146-4c328a252530" name="Changes" comment="" />
+      <created>1681497373607</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1681497373607</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
